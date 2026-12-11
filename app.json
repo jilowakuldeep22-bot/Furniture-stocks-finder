@@ -1,0 +1,12 @@
+{
+  "expo": {
+    "name": "Furniture Stock",
+    "slug": "furniture-stock-app",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "android": {
+      "package": "com.kuldeep.furniturestock",
+      "versionCode": 1
+    }
+  }
+}
